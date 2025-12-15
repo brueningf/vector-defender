@@ -1,0 +1,35 @@
+body,
+html,
+.ui-layer {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+svg {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+.player-ship {
+    fill: #00ff00;
+    stroke: #ffffff;
+    stroke-width: 2;
+}
+
+.enemy {
+    fill: #ff0000;
+    stroke: #ffffff;
+    stroke-width: 1;
+}
+
+.projectile {
+    stroke: #ffff00;
+    stroke-width: 2;
+}
